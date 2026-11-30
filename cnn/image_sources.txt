@@ -1,0 +1,4 @@
+osurce for training images for computer visin
+1. Imagenet
+2.coco
+3. google open images
